@@ -722,9 +722,9 @@ header, .wrap {
     </table>
 </template>
         <div class="tabs" style="display: flex; gap: 10px; margin-bottom: 15px; justify-content: center;">
-            <button class="tab-btn active" data-term="1" style="padding: 8px 16px; border: none; background-color: var(--muted-gray-bg); color: var(--muted); border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: all 0.2s;" onmouseover="if(!this.classList.contains('active')) this.style.backgroundColor='var(--accent-2)'" onmouseout="if(!this.classList.contains('active')) this.style.backgroundColor='var(--muted-gray-bg)'">春学期</button>
+            <button class="tab-btn" data-term="1" style="padding: 8px 16px; border: none; background-color: var(--muted-gray-bg); color: var(--muted); border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: all 0.2s;" onmouseover="if(!this.classList.contains('active')) this.style.backgroundColor='var(--accent-2)'" onmouseout="if(!this.classList.contains('active')) this.style.backgroundColor='var(--muted-gray-bg)'">春学期</button>
             <button class="tab-btn" data-term="2" style="padding: 8px 16px; border: none; background-color: var(--muted-gray-bg); color: var(--muted); border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: all 0.2s;" onmouseover="if(!this.classList.contains('active')) this.style.backgroundColor='var(--accent-2)'" onmouseout="if(!this.classList.contains('active')) this.style.backgroundColor='var(--muted-gray-bg)'">夏学期</button>
-            <button class="tab-btn" data-term="3" style="padding: 8px 16px; border: none; background-color: var(--muted-gray-bg); color: var(--muted); border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: all 0.2s;" onmouseover="if(!this.classList.contains('active')) this.style.backgroundColor='var(--accent-2)'" onmouseout="if(!this.classList.contains('active')) this.style.backgroundColor='var(--muted-gray-bg)'">秋学期</button>
+            <button class="tab-btn active" data-term="3" style="padding: 8px 16px; border: none; background-color: var(--muted-gray-bg); color: var(--muted); border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: all 0.2s;" onmouseover="if(!this.classList.contains('active')) this.style.backgroundColor='var(--accent-2)'" onmouseout="if(!this.classList.contains('active')) this.style.backgroundColor='var(--muted-gray-bg)'">秋学期</button>
         </div>
         <div id="fullScheduleContainer" class="tablewrap"></div>
     </div>
@@ -894,7 +894,7 @@ const scheduleData1 =
   },
   {
     "session": "11",
-    "class": "<font color = 'red'>■ 前半：<\/font><br>単回帰①<br><br><font color = 'darkgreen'>■ 後半：<\/font><br> 第6章 同一語の語形変化<br>（担当者：C. S.）<br><a href = 'https://keiosfc-aki2025.github.io/Seminar-B-Language-DH-FW/stimuli.csv'>PC Ibex: 刺激文<\/a><br><a href = 'https://www.youtube.com/watch?v=6RwwI4eFAfU'>PC Ibex ビデオ５: 公開<\/a><br><a href = 'https://www.youtube.com/watch?v=6RwwI4eFAfU'>PC Ibex ビデオ５: 公開<\/a><br><a href = 'https://www.youtube.com/watch?v=xGCuvh815j4'>クラウドソーシング<\/a>",
+    "class": "<font color = 'red'>■ 前半：<\/font><br>単回帰①<br><br><font color = 'darkgreen'>■ 後半：<\/font><br> 第6章 同一語の語形変化<br>（担当者：C. S.）<br><a href = 'https://keiosfc-aki2025.github.io/Seminar-B-Language-DH-FW/stimuli.csv'>PC Ibex: 刺激文<\/a><br><a href = 'https://www.youtube.com/watch?v=6RwwI4eFAfU'>PC Ibex ビデオ５: 公開<\/a><br><a href = 'https://www.youtube.com/watch?v=xGCuvh815j4'>ビデオ６：クラウドソーシング<\/a>",
     "date": "2026/6/30",
     "video": "Lec 4-2 <span class=\"lang-ja\">点推定<\/span><span class=\"lang-en\">Point Estimation<\/span> (33 min 26 sec)<https://www.youtube.com/watch?v=DiCOSEdmd14>,\n　Lec 4-3 <span class=\"lang-ja\">不偏性<\/span><span class=\"lang-en\">Unbiasedness<\/span> (32 min. 30 sec)<https://www.youtube.com/watch?v=McDTuR6utEs&feature=youtu.be>[#ffffff],\n　Lec 4-3 <span class=\"lang-ja\">区間推定<\/span><span class=\"lang-en\">Interval estimation<\/span> (20 min 00 sec)<https://www.youtube.com/watch?v=XKEfEIGBQnc>, *<span class=\"lang-ja\">2023年6月2日（台風によるオンライン授業）<\/span><span class=\"lang-en\">Mtg log<\/span><https://www.youtube.com/watch?v=V6J_KeS70YE&feature=youtu.be>[#ffffff]",
     "deadlineHW": "2026/7/7 16:30:00",
@@ -1128,6 +1128,7 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": " 16:30:00",
+    "X.4": "",
     "date2": ""
   },
   {
@@ -1138,6 +1139,7 @@ const scheduleData3 =
     "deadlineHW": "2026/10/12 16:30:00",
     "comment": "t検定、単回帰分析、重回帰分析、分散分析では、従属変数yに影響を与える独立変数（たち）は、比率尺度を取るか、名義尺度を取るとしても、AかBのように、比較的少数の分かりやすい対立を持っていました。しかし、中には、「AかBか」の二値の固定的なパターンを示すわけではなく、「使われた形容詞が何か」とか「回答してくれた人がだれか」のようにその値が多数存在する母集団の中からランダムに抽出されたと考えざるを得ないケースもあります。このような変数は変量効果変数、英語で言えばRandom-Effects Variablesと呼ばれます。これをモデル化するのが今回の授業の目的でした。確定的な値ではなく、確率的な値をバリエーションを持つため、この変数の背後に確率分布が想定されるという点を押さえてください。\n",
     "deadlineClass": "2026/10/5 16:30:00",
+    "X.4": "",
     "date2": "2026/10/5"
   },
   {
@@ -1148,6 +1150,7 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": " 16:30:00",
+    "X.4": "",
     "date2": ""
   },
   {
@@ -1158,6 +1161,7 @@ const scheduleData3 =
     "deadlineHW": "2026/10/19 16:30:00",
     "comment": "t検定、単回帰分析、重回帰分析、分散分析では、従属変数yに影響を与える独立変数（たち）は、比率尺度を取るか、名義尺度を取るとしても、AかBのように、比較的少数の分かりやすい対立を持っていました。しかし、中には、「AかBか」の二値の固定的なパターンを示すわけではなく、「使われた形容詞が何か」とか「回答してくれた人がだれか」のようにその値が多数存在する母集団の中からランダムに抽出されたと考えざるを得ないケースもあります。このような変数は変量効果変数、英語で言えばRandom-Effects Variablesと呼ばれます。これをモデル化するのが今回の授業の目的でした。確定的な値ではなく、確率的な値をバリエーションを持つため、この変数の背後に確率分布が想定されるという点を押さえてください。\n",
     "deadlineClass": "2026/10/12 16:30:00",
+    "X.4": "",
     "date2": "2026/10/12"
   },
   {
@@ -1168,6 +1172,7 @@ const scheduleData3 =
     "deadlineHW": "2026/10/26 16:30:00",
     "comment": "今回は（前回の第2講の最後の話に続いて）有名な統計量にいったいどういうものがあるのかを紹介する具体事例の紹介です。その意味で、少し中高の数学の授業っぽかったでしょうか…。\n\n　なお、今回は、いろんな指標がたくさん登場したのですが、あくまで紹介という感じなので、あまり完璧主義者にならずに、ふーんと思って聞いていただいて結構です。つまり、「全部の定義を覚えて自分で計算できればイケナイのか！つらい！」と思う必要はありません。そのような微視的な姿勢で臨むよりも、少し肩の力を抜いて、「具体例を通じて、統計量の背景にある大きな考え方（ストーリー）に慣れておこうかな～」とか「オーライ、オーライ、細かい定義は、必要になった時に見返すよ～」というくらいの、そんな緩やかな心構えで大丈夫です（みなさんの研究でも具体的な計算はPCがやってくれますから）。将来知りたい時が来た時のための「事典」を用意しておいたのがこのClass 3だった、とでも捉えておいてください。\n\n　そうは言っても、「なんか覚えておかなければならないものがあったんでしょ…取捨選択するならば何を優先的に覚えればいいの？」と思った方は、この第2講で学んだ統計量の中でも、今後、圧倒的に「平均」「分散」「共分散」という三つの統計量が活躍していきますので、この三つだけは少なくとも押さえておいてください。\n\n　なお、「分散」と「共分散」については、頼まれて書いた原稿があるので、それを上の「補足資料」においておきました。ビデオを見て分かりにくいなと思ったら、併せてお読みいただき、理解に役立ててみてください。",
     "deadlineClass": "2026/10/19 16:30:00",
+    "X.4": "",
     "date2": "2026/10/19"
   },
   {
@@ -1178,6 +1183,7 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": " 16:30:00",
+    "X.4": "",
     "date2": ""
   },
   {
@@ -1188,6 +1194,7 @@ const scheduleData3 =
     "deadlineHW": "2026/11/2 16:30:00",
     "comment": "GWも終わって、いろいろな授業も難しい内容を扱い始めるころでしょうから、予習・復習も少ししんどくなってきている人もいるかもしれませんね。でも、修行の先には、成長した自分がいると思って、ぜひくじけず、初心を忘れず、未来を見据えて頑張っていきましょう。\n\n　さて、話の流れとしては、今回は、前回Class 3の発展というよりも、標本分布と中心極限定理のお話をしたClass2の続きになっています。\n\n　ちょっと複雑な見た目の式が登場して、身構えた人も多かったかもしれませんね。しかし、決していきなり数式を見て「わからない」と思わないことです。一見すると複雑な形をしているというものでも、いくつかのパーツが寄せ集まってできています。なぜそれぞれのパーツが必要だったのか、という「理屈」の方を追いかけてやると、「統計の物語」を楽しむことができるようになってくると思います。巨視的な視点を持つことが統計学を得意に、そして、楽しむためのコツです。\n\n　…といわれると、あれ、いったい大きな物語とは何だったんだっけ、と思ってしまう人もいるかもしれないので、念のため、ここまでの授業で、どのようなストーリーを分かっていただいて欲しかったのかを、まとめておきますね。\n\n　統計手法には、リサーチクエスチョンに合わせて色々なものが提案されていました。そして、それらは独立変数がどのような性質で、従属変数がどのような性質なのか、という視点から分類されるのでしたね（第1講）。その中で一番単純なケースが、独立変数が名義尺度で、従属変数が比率尺度となるこのt検定でした（第3講）。t検定は、標本分布の中における統計量のポジショニングを問題とするので、その前座として、第2講で、統計量や標本分布という重要概念を習い、そして、「平均」という統計量の持つ大変便利な性質である「中心極限定理」を学んでおいたのでした。平均に注目したいのは、その標本分布が（標準）正規分布という扱いやすい分布に結び付いていたからです。しかし、残念ながら、全知全能の視点には立てない人間の宿命として、標準正規分布は使用することができず、そこで工夫を凝らして標準正規分布に「なりかけ」の分布であるt分布を使わざるをえなくなった…。こうして、わたしたちは、t分布という標本分布を用いて帰無仮説の是非を考える仮説検定を使うことができるようになった…こんなことが、今回までの授業の物語です。",
     "deadlineClass": "2026/10/26 16:30:00",
+    "X.4": "",
     "date2": "2026/10/26"
   },
   {
@@ -1198,6 +1205,7 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": " 16:30:00",
+    "X.4": "",
     "date2": ""
   },
   {
@@ -1208,6 +1216,7 @@ const scheduleData3 =
     "deadlineHW": "2026/11/9 16:30:00",
     "comment": "もう一度、Class 4のコメントを読んで、現在のわれわれの立ち位置を復習してください。さて、このClass 5では、あるバージョンアップを行って、「二群の差の検定」のロジックを完成させました。\n\n　それは、どういうものかというと、Class 4まででは、「yの平均」という一つの集団から計算された統計量を話題にしていたのですが、今回は、二群（つまり、二つのグループですね）の平均値の差を話題にしたいので、「y1の平均値」-「y0の平均値」という引き算が登場しました。やだな…式が複雑になってしまった…式が変わってしまったら、今までの議論が使えなくなってしまうんじゃないか、と思いきや、正規分布の再生性という便利な性質のおかげで、実は今までの議論をそのままリサイクルすることができるのだった…！というラッキーさが伝わっていたらうれしいです。\n\n　さらに、「二種類の過誤」という付録では、仮説検定に付きまとうリスクの話もしておきましたので、こちらもしっかり覚えておいてくださいね。",
     "deadlineClass": "2026/11/2 16:30:00",
+    "X.4": "",
     "date2": "2026/11/2"
   },
   {
@@ -1218,6 +1227,7 @@ const scheduleData3 =
     "deadlineHW": "2026/11/16 16:30:00",
     "comment": "「二群の平均値差の検定」、つまり、二つの集団の平均値に母集団レベルで差があるのかを議論することは、分野を問わず多くの研究者が関心を寄せる問いです。それはせんじ詰めれば「差はあるのかい！ないのかい！どっちなんだい！」というものです。しかし、二つのグループの差を議論するときに「あるのかないのか（検定）」だけではなく、「どのくらいあるのか？」という視点からも論じることができますね。\n\n　こういうときに用いられるのが、区間推定や効果量という概念です。昔は、検定だけで論文が書くことが横行していた暗黒時代もありましたが、その結果、ブラックボックス的に統計を使っている人たちが（本人も自覚しないまま）「実質的には差なんてないのに、差はある（ので、AとBは違う）」なんてへんてこな結論を主張してしまったりして大きな問題になりました。そこで、「あるない」だけでなく「どのくらい」ということについても論文でふれるという研究潮流が生まれ定着しました。みなさんの研究でも、このような複数の視点からデータを解釈する姿勢はぜひ実践してみてください。",
     "deadlineClass": "2026/11/9 16:30:00",
+    "X.4": "",
     "date2": "2026/11/9"
   },
   {
@@ -1228,6 +1238,7 @@ const scheduleData3 =
     "deadlineHW": "2026/12/7 16:30:00",
     "comment": "",
     "deadlineClass": " 16:30:00",
+    "X.4": "",
     "date2": ""
   },
   {
@@ -1238,6 +1249,7 @@ const scheduleData3 =
     "deadlineHW": "2026/11/30 16:30:00",
     "comment": "",
     "deadlineClass": "2026/11/16 16:30:00",
+    "X.4": "",
     "date2": "2026/11/16"
   },
   {
@@ -1248,86 +1260,73 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": "2026/11/23 16:30:00",
+    "X.4": "",
     "date2": "2026/11/23"
   },
   {
     "session": "8",
     "class": "<font color = 'red'><b>プロジェクト発表会<\/b><\/font>",
     "date": "2026/11/30",
-    "video": "Lec 2-1 母集団 (11:49)<youtube.com/watch?v=PQcDQ_64Zuo&feature=youtu.be>,\n補足１ 幾何的な解釈 (9:45)<https://www.youtube.com/watch?v=OrAXWaHh7Mw>,\n補足２ 具体的な実践例 (7:22)<https://www.youtube.com/watch?v=G-9QezE7Z5o>",
+    "video": "",
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": "2026/11/30 16:30:00",
+    "X.4": "",
     "date2": "2026/11/30"
   },
   {
     "session": "9",
-    "class": "<font color = 'red'>■ 前半：<\/font><br>ロジスティック回帰②<br><br><font color = 'blue'>■ 後半：<\/font><br>コーパス",
+    "class": "<font color = 'red'>休講<\/font>",
     "date": "2026/12/7",
-    "video": "Lec 2-2 最尤推定法の特徴 (9:25)<https://www.youtube.com/watch?v=rSAmzEsjf3c&feature=youtu.be>,\nLec 2-2 アルゴリズム (20:03)<https://www.youtube.com/watch?v=J4OvOXzb52k>,\nLec 2-3 評価１：残差逸脱度  (29:17)<youtube.com/watch?v=f4neXWOchd4&feature=youtu.be>",
+    "video": "Lec 2-1 母集団 (11:49)<youtube.com/watch?v=PQcDQ_64Zuo&feature=youtu.be>,\n補足１ 幾何的な解釈 (9:45)<https://www.youtube.com/watch?v=OrAXWaHh7Mw>,\n補足２ 具体的な実践例 (7:22)<https://www.youtube.com/watch?v=G-9QezE7Z5o>",
     "deadlineHW": "2026/12/14 16:30:00",
     "comment": "",
     "deadlineClass": "2026/12/7 16:30:00",
+    "X.4": "",
     "date2": "2026/12/7"
   },
   {
     "session": "10",
-    "class": "<font color = 'red'>■ 前半：<\/font><br> ロジスティック回帰③<br><br><font color = 'darkgreen'>■ 後半：<br><\/font>第13章 世界知識と意味<br>（担当：）",
+    "class": "<font color = 'red'>■ 前半：<\/font><br>ロジスティック回帰②<br><br><font color = 'darkgreen'>■ 後半：<\/font><br>第10章 名詞句<br>（担当：C.S）<br>\n+第11章 節を超えた関係<br>（担当：Y. M. + Y. U.）",
     "date": "2026/12/14",
-    "video": "Lec 2-3 評価２：仮説検定<https://www.youtube.com/watch?v=LcU728oCCSA>,\nLec 2-3 評価３：モデル選択(26:27)<https://www.youtube.com/watch?v=GS2TvlgwFgk>,\nLec 2-3 評価３：残差 (7:51)<youtube.com/watch?v=d2AqyuTDz-0&feature=youtu.be>",
-    "deadlineHW": "2026/11/21 16:30:00",
+    "video": "Lec 2-2 最尤推定法の特徴 (9:25)<https://www.youtube.com/watch?v=rSAmzEsjf3c&feature=youtu.be>,\nLec 2-2 アルゴリズム (20:03)<https://www.youtube.com/watch?v=J4OvOXzb52k>,\nLec 2-3 評価１：残差逸脱度  (29:17)<youtube.com/watch?v=f4neXWOchd4&feature=youtu.be>",
+    "deadlineHW": "2026/12/21 16:30:00",
     "comment": "統計手法は、x (独立変数)とy (従属変数)の種類によって分類され、x（名義）、y（比率）が、t検定を用いる場面である、という話をしてきました。その話が終わったので、次にx（比率）、y（比率）という場面で使われる統計手法として、ここでは、単回帰分析の紹介を始めてまいりました。\n\n　しかし、ここでのポイントは「t検定と全くの別物として、単回帰分析を捉えないで！」です。t検定で習った話の自然な拡張として単回帰分析が存在している、ということを訴えたくて、上にも掲載している立体的な図まで持ち出して、みなさんにご紹介しました。独立変数が、0と1のどちらかしか取れないt検定の枠組みと比べたら、0でも1でも、2.5でも、ルート99でも、なんでもござれ、という単回帰分析の枠組みは、より一般的なモデルを提案しているということが分かるでしょう。\n\n　なので、次週以降の講義内容についても、ある程度もう予測がついているという人もいるかもしれませんね。そうなんです。これから、t検定的な枠組みでそうであったように、「直線は地面と平行なのか、傾いているのか、どっちなんだい！」という「あるのかないのか」の議論を行ったり、「傾いているとして、その傾きがどのくらいなの？」という視点から議論を行ったりします。そこで、来週は、単回帰分析というより一般的な枠組みで、検定や区間推定、点推定の話を見ていきたいと思います！",
     "deadlineClass": "2026/12/14 16:30:00",
+    "X.4": "",
     "date2": "2026/12/14"
   },
   {
     "session": "11",
-    "class": "<font color = 'red'>■ 前半：<\/font><br>ロジスティック回帰④<br><br><font color = 'darkgreen'>■ 後半：<\/font><br>第14章 言語の普遍性と多様性<br>（担当：）",
-    "date": "2026/11/21",
-    "video": "Lec 3-0 あらすじ (4:28)<youtube.com/watch?v=fgsYzm7Y0M8&feature=youtu.be>,\nLec 3-1 母集団 (7:53)<youtube.com/watch?v=sDtP0Kyn5PY&feature=youtu.be>,\nLec 2-3 オフセット(13:24)<youtube.com/watch?v=uNwGN4dtE98&feature=youtu.be>\n",
-    "deadlineHW": "2026/12/28 16:30:00",
+    "class": "<font color = 'red'>■ 前半：<\/font><br> ロジスティック回帰③<br><br><font color = 'darkgreen'>■ 後半：<br><\/font>第12章 話し手と聞き手の関係<br>（担当：Y.G.）",
+    "date": "2026/12/21",
+    "video": "Lec 2-3 評価２：仮説検定<https://www.youtube.com/watch?v=LcU728oCCSA>,\nLec 2-3 評価３：モデル選択(26:27)<https://www.youtube.com/watch?v=GS2TvlgwFgk>,\nLec 2-3 評価３：残差 (7:51)<youtube.com/watch?v=d2AqyuTDz-0&feature=youtu.be>",
+    "deadlineHW": "2027/1/4 16:30:00",
     "comment": "第7回目ということで、この授業もおよそ半分の地点に到達しました。発表やら課題やらできつい時期かもしれませんね。ですが、ここまでたどり着いた皆さんです。後半戦もきっと駆け抜けられます！\n\n　駆け抜けられると思う、その証拠が、t検定の話で話題になった概念が、再び登場しはじめてきたことです。標本、母集団、統計量、標本分布という役職が、やはりこの単回帰分析でも主要な役分かりを果たしていて、得られた標本を基に、母集団の値を推定するというパターンは、全く同じです。何度も出てくる概念はそれだけ重要だということ。もう一度単回帰分析の文脈で理解を深め、この繰り返しで、残りの学期を制覇してしまいましょう！\n\n　ちょうど、この「反復」という事実が、t検定的な枠組みの発展として単回帰分析の話があるをも示唆しています。時間の都合上、t検定の時には触れられなかった不偏性などの話を回収したり、t検定とは少し式の形は違ったりしていますが（この式の形は覚える必要はありません）、やろうとしていることは、押さえられているという気持ちでいられたら、順風満帆！100点満点です！\n\n　なお、昔、台風で授業をオンラインで実施した時のログがありますので、参考されたい方は次のリンクをご活用ください。",
     "deadlineClass": "2026/11/21 16:30:00",
-    "date2": "2026/11/21"
+    "X.4": "",
+    "date2": "2026/12/21"
   },
   {
     "session": "",
     "class": "<font color = 'red'>年末休み<\/font>",
-    "date": "2026/12/28",
-    "video": "",
-    "deadlineHW": "2027/1/4 16:30:00",
-    "comment": "",
-    "deadlineClass": "2026/12/28 16:30:00",
-    "date2": "2026/12/28"
-  },
-  {
-    "session": "",
-    "class": "<font color = 'red'>お正月休み<\/font>",
     "date": "2027/1/4",
     "video": "",
     "deadlineHW": "<font color = \"red\"><b>2027/1/8<\/b><\/font> 16:30:00",
     "comment": "",
     "deadlineClass": "2027/1/4 16:30:00",
+    "X.4": "",
     "date2": "2027/1/4"
   },
   {
-    "session": "Part",
-    "class": "第3講 ポワソン回帰",
-    "date": "",
-    "video": "",
-    "deadlineHW": " 16:30:00",
-    "comment": "",
-    "deadlineClass": " 16:30:00",
-    "date2": ""
-  },
-  {
     "session": "12",
-    "class": "<font color = 'red'>振替授業<\/font><br><font color = 'red'>■ 前半：<\/font><br>ポワソン回帰<br><br><font color = 'blue'>■ 後半：<\/font><br>コーパス",
+    "class": "<font color = 'red'>■ 前半：<\/font><br>ロジスティック回帰④<br><br><font color = 'darkgreen'>■ 後半：<\/font><br>第13章 世界知識と意味<br>（担当：S. Y.）",
     "date": "2027/1/8（金）",
-    "video": "期末プロジェクトに向け全力を傾ける！",
+    "video": "Lec 3-0 あらすじ (4:28)<youtube.com/watch?v=fgsYzm7Y0M8&feature=youtu.be>,\nLec 3-1 母集団 (7:53)<youtube.com/watch?v=sDtP0Kyn5PY&feature=youtu.be>,\nLec 2-3 オフセット(13:24)<youtube.com/watch?v=uNwGN4dtE98&feature=youtu.be>\n",
     "deadlineHW": "2027/1/11 16:30:00",
     "comment": "統計学で一番怖いのは「なんかわからないけれど、ブラックボックスで使って答えが出ている（らしい）」という状態です。仕組みが分かっていないので、間違って（いるのに自信を持ってしまって）いるかもしれないからです。\n\n　t検定のモデルも、単回帰のモデルも、あくまで「モデル」なんですね。「仮に母集団が一本の直線で要約できている状態だったとしたら」という前提があり、「それなら、その直線の傾きは、3から5暗いと考えざるを得ないね」とか「それなら、その直線の傾きは0ではないね」という議論をしているわけですが、当然「そもそも『母集団が一本の直線で要約できている状態』」だって盲目的に信じていいのかな…。こういう疑念は、どんな統計モデルを母集団に仮定するときであっても、常に考えておかないといけない大事なことです。そして、上に指摘したブラックボックス統計学者が忘れてしまいがちなことです。\n\n　残差や決定係数、そして様々な回帰診断といった、このClass 8で紹介された概念は、こういった統計学における「自制心」に関わる指標です。実践では、ぜひこのような検証を行い、慎重な統計ユーザーというものを目指していってほしいなと思います。",
     "deadlineClass": "2027/1/8 16:30:00",
+    "X.4": "<font color = 'red'>振替授業<\/font><br><font color = 'red'>■ 前半：<\/font><br>ポワソン回帰<br><br><font color = 'blue'>■ 後半：<\/font><br>コーパス",
     "date2": "2027/1/8（金）"
   },
   {
@@ -1338,16 +1337,29 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": "2027/1/11 16:30:00",
+    "X.4": "",
     "date2": "2027/1/11"
   },
   {
+    "session": "Part",
+    "class": "第3講 ポワソン回帰",
+    "date": "",
+    "video": "",
+    "deadlineHW": " 16:30:00",
+    "comment": "",
+    "deadlineClass": " 16:30:00",
+    "X.4": "",
+    "date2": ""
+  },
+  {
     "session": "13",
-    "class": "<font color = 'red'><br>まとめと展望<\/font>",
+    "class": "<font color = 'red'>■ 前半：<\/font><br>ロジスティック回帰④<br><br><font color = 'darkgreen'>■ 後半：<\/font><br>第14章 言語の普遍性と多様性<br>（担当：J. K.）",
     "date": "2027/1/18",
     "video": "期末プロジェクトに向け全力を傾ける！",
     "deadlineHW": "2027/1/25 16:30:00",
     "comment": "",
     "deadlineClass": "2027/1/18 16:30:00",
+    "X.4": "",
     "date2": "2027/1/18"
   },
   {
@@ -1358,6 +1370,7 @@ const scheduleData3 =
     "deadlineHW": " 16:30:00",
     "comment": "",
     "deadlineClass": "2027/1/25 16:30:00",
+    "X.4": "",
     "date2": "2027/1/25"
   }
 ]
@@ -1419,7 +1432,7 @@ function parseEntries(fieldStr){
 // Rendering
 // ----------------------
 // 現在選択されている学期のデータを保持する変数
-let currentScheduleData = scheduleData1;
+let currentScheduleData = scheduleData3;
 function init(){
   generalCommentDiv.textContent = GeneralComment;
   const tableFull = tableTemplate.content.cloneNode(true).querySelector('table');
